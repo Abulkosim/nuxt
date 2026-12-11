@@ -1,0 +1,15 @@
+
+ RUN  v5.1.2 /Users/abulkosim/Desktop/github/nuxt
+
+ ✓ |nuxt| test/nuxt/router.options.test.ts (22 tests) 2314ms
+
+ Test Files  1 passed (1)
+      Tests  22 passed (22)
+   Start at  02:45:34
+   Duration  2.69s (tests 91%, environment 6%, setup 2%, transform 1%, import 1%)
+
+
+To open last Flakiness report, run:
+
+  npx flakiness show
+

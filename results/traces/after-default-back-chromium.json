@@ -1,0 +1,364 @@
+{
+  "result": {
+    "browser": "chromium",
+    "scenario": "back",
+    "url": "/",
+    "scrollYBeforeNavigation": 2210,
+    "startY": 0,
+    "finalY": 2210,
+    "targetTopAfter": null,
+    "transitionFinishedAt": 1051,
+    "firstScrollMoveAt": 1082,
+    "scrollSettledAt": 1082,
+    "scrollsBeforeTransitionEnds": false,
+    "framesWithScrollChange": 1,
+    "largestSingleFrameJump": 2210
+  },
+  "trace": [
+    {
+      "t": 0,
+      "y": 0,
+      "pages": "Page B@1.00"
+    },
+    {
+      "t": 33,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.00"
+    },
+    {
+      "t": 64,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.01"
+    },
+    {
+      "t": 82,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.02"
+    },
+    {
+      "t": 99,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.03"
+    },
+    {
+      "t": 115,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.05"
+    },
+    {
+      "t": 131,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.07"
+    },
+    {
+      "t": 149,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.09"
+    },
+    {
+      "t": 165,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.12"
+    },
+    {
+      "t": 182,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.15"
+    },
+    {
+      "t": 198,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.19"
+    },
+    {
+      "t": 215,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.22"
+    },
+    {
+      "t": 232,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.26"
+    },
+    {
+      "t": 249,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.30"
+    },
+    {
+      "t": 265,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.33"
+    },
+    {
+      "t": 281,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.37"
+    },
+    {
+      "t": 299,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.41"
+    },
+    {
+      "t": 315,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.44"
+    },
+    {
+      "t": 331,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.48"
+    },
+    {
+      "t": 349,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.51"
+    },
+    {
+      "t": 365,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.55"
+    },
+    {
+      "t": 382,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.58"
+    },
+    {
+      "t": 399,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.60"
+    },
+    {
+      "t": 415,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.63"
+    },
+    {
+      "t": 432,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.66"
+    },
+    {
+      "t": 449,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.68"
+    },
+    {
+      "t": 465,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.71"
+    },
+    {
+      "t": 482,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.73"
+    },
+    {
+      "t": 499,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.75"
+    },
+    {
+      "t": 515,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.77"
+    },
+    {
+      "t": 532,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.79"
+    },
+    {
+      "t": 549,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.80"
+    },
+    {
+      "t": 565,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.82"
+    },
+    {
+      "t": 582,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.83"
+    },
+    {
+      "t": 599,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.85"
+    },
+    {
+      "t": 615,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.86"
+    },
+    {
+      "t": 632,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.87"
+    },
+    {
+      "t": 648,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.89"
+    },
+    {
+      "t": 665,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.90"
+    },
+    {
+      "t": 681,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.91"
+    },
+    {
+      "t": 698,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.92"
+    },
+    {
+      "t": 715,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.92"
+    },
+    {
+      "t": 732,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.93"
+    },
+    {
+      "t": 748,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.94"
+    },
+    {
+      "t": 765,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.95"
+    },
+    {
+      "t": 798,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.96"
+    },
+    {
+      "t": 815,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.97"
+    },
+    {
+      "t": 849,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.98"
+    },
+    {
+      "t": 899,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.99"
+    },
+    {
+      "t": 915,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@0.99"
+    },
+    {
+      "t": 965,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@1.00"
+    },
+    {
+      "t": 1015,
+      "y": 0,
+      "pages": "Page B@1.00 + Page A@1.00"
+    },
+    {
+      "t": 1065,
+      "y": 0,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1082,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1115,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1215,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1315,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1415,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1515,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1615,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1715,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1815,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 1915,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2015,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2114,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2215,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2315,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2415,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    },
+    {
+      "t": 2515,
+      "y": 2210,
+      "pages": "Page A@1.00"
+    }
+  ]
+}

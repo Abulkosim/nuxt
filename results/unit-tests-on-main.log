@@ -1,0 +1,85 @@
+
+ RUN  v5.1.2 /Users/abulkosim/Desktop/github/nuxt
+
+ ❯ |nuxt| test/nuxt/router.options.test.ts (22 tests | 3 failed) 2582ms
+   ✓ scrollBehavior of router options with global transition (5)
+     ✓ should not trigger scrollTo when trailing slash is added/removed 111ms
+     ✓ should call scrollTo after page transition is finished with async component 107ms
+     ✓ should call scrollTo after page transition is finished with sync component 119ms
+     ✓ should set _transitionPromise at page:start and clean up after transition finishes with async component 113ms
+     ✓ should set _transitionPromise at page:start and clean up after transition finishes with sync component 114ms
+   ❯ scrollBehavior with a transition that shows both pages at once (6)
+     × should scroll to top before the transition ends with no mode 228ms
+     × should scroll to top before the transition ends with `in-out` mode 210ms
+     × should scroll to top before the transition ends with a `pageTransition` from page meta 162ms
+     ✓ should wait for the transition to end with `out-in` mode 214ms
+     ✓ should wait for the transition to end when scrolling to a hash 214ms
+     ✓ should wait for the transition to end when restoring a saved position 316ms
+   ✓ scrollBehavior with cross-layout transitions (#34196) (1)
+     ✓ should not scrollTo before the layout transition finishes on cross-layout navigation 113ms
+   ✓ scrollBehavior with scrollToTop and fixed page key (4)
+     ✓ should not scroll to top on router.push when page key is unchanged and scrollToTop is false 6ms
+     ✓ should not scroll to top on router.replace when page key is unchanged and scrollToTop is false 5ms
+     ✓ should scroll to top on router.push when page key is unchanged but scrollToTop is true 6ms
+     ✓ should scroll to top on router.replace when page key is unchanged but scrollToTop is true 3ms
+   ✓ scrollBehavior with hash on the same page (2)
+     ✓ should respect scroll-margin-top and root scroll-padding-top for the #section target 1ms
+     ✓ should respect scroll-margin-top and root scroll-padding-top for the #5-tips target 0ms
+   ✓ scrollBehavior between pages (4)
+     ✓ should scroll to top between routes sharing a component 108ms
+     ✓ should scroll to top between sibling nested routes 110ms
+     ✓ should scroll to top when a `scrollToTop` function allows it 111ms
+     ✓ should not scroll to top when a `scrollToTop` function forbids it 109ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |nuxt| test/nuxt/router.options.test.ts > scrollBehavior with a transition that shows both pages at once > should scroll to top before the transition ends with no mode
+ FAIL  |nuxt| test/nuxt/router.options.test.ts > scrollBehavior with a transition that shows both pages at once > should scroll to top before the transition ends with `in-out` mode
+AssertionError: expected "bound bound scrollTo" to have been called before "vi.fn()"
+
+- Expected
++ Received
+
+- [Function Mock]
++ [Function bound bound scrollTo]
+
+ ❯ test/nuxt/router.options.test.ts:225:22
+    223|     await navigateFrom('/overlap/a', '/overlap/b')
+    224|     expect(scrollTo).toHaveBeenCalledWith({ left: 0, top: 0 })
+    225|     expect(scrollTo).toHaveBeenCalledBefore(pageTransitionFinish)
+       |                      ^
+    226|   })
+    227|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |nuxt| test/nuxt/router.options.test.ts > scrollBehavior with a transition that shows both pages at once > should scroll to top before the transition ends with a `pageTransition` from page meta
+AssertionError: expected "bound bound scrollTo" to have been called before "vi.fn()"
+
+- Expected
++ Received
+
+- [Function Mock]
++ [Function bound bound scrollTo]
+
+ ❯ test/nuxt/router.options.test.ts:232:22
+    230|     await navigateFrom('/overlap/meta-a', '/overlap/meta-b')
+    231|     expect(scrollTo).toHaveBeenCalledWith({ left: 0, top: 0 })
+    232|     expect(scrollTo).toHaveBeenCalledBefore(pageTransitionFinish)
+       |                      ^
+    233|   })
+    234|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 19 passed (22)
+   Start at  02:45:28
+   Duration  2.96s (tests 91%, environment 6%, setup 1%, transform 1%)
+
+
+To open last Flakiness report, run:
+
+  npx flakiness show
+
